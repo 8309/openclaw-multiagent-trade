@@ -1,0 +1,110 @@
+{
+  "symbol": "BTCUSDT",
+  "snapshot": {
+    "lastUpdateId": 100,
+    "bids": [
+      ["100.0", "1.0"],
+      ["99.5", "2.0"]
+    ],
+    "asks": [
+      ["100.5", "1.0"],
+      ["101.0", "2.0"]
+    ]
+  },
+  "messages": [
+    {
+      "stream": "btcusdt@depth@100ms",
+      "data": {
+        "e": "depthUpdate",
+        "E": 1000,
+        "s": "BTCUSDT",
+        "U": 101,
+        "u": 101,
+        "pu": 100,
+        "b": [["100.1", "1.2"]],
+        "a": [["100.4", "0.8"]]
+      }
+    },
+    {
+      "stream": "btcusdt@aggTrade",
+      "data": {
+        "e": "aggTrade",
+        "E": 1100,
+        "s": "BTCUSDT",
+        "p": "100.35",
+        "q": "0.5",
+        "T": 1100,
+        "m": false
+      }
+    },
+    {
+      "stream": "btcusdt@bookTicker",
+      "data": {
+        "e": "bookTicker",
+        "E": 1200,
+        "s": "BTCUSDT",
+        "b": "100.1",
+        "a": "100.4"
+      }
+    },
+    {
+      "stream": "btcusdt@markPrice",
+      "data": {
+        "e": "markPriceUpdate",
+        "E": 1300,
+        "s": "BTCUSDT",
+        "p": "100.32"
+      }
+    },
+    {
+      "stream": "btcusdt@depth@100ms",
+      "data": {
+        "e": "depthUpdate",
+        "E": 1400,
+        "s": "BTCUSDT",
+        "U": 102,
+        "u": 102,
+        "pu": 101,
+        "b": [["100.2", "1.0"]],
+        "a": [["100.45", "1.0"]]
+      }
+    },
+    {
+      "stream": "btcusdt@aggTrade",
+      "data": {
+        "e": "aggTrade",
+        "E": 1500,
+        "s": "BTCUSDT",
+        "p": "100.40",
+        "q": "0.6",
+        "T": 1500,
+        "m": false
+      }
+    },
+    {
+      "stream": "btcusdt@depth@100ms",
+      "data": {
+        "e": "depthUpdate",
+        "E": 1600,
+        "s": "BTCUSDT",
+        "U": 103,
+        "u": 103,
+        "pu": 102,
+        "b": [["100.15", "0"]],
+        "a": [["100.35", "1.2"]]
+      }
+    },
+    {
+      "stream": "btcusdt@aggTrade",
+      "data": {
+        "e": "aggTrade",
+        "E": 1700,
+        "s": "BTCUSDT",
+        "p": "100.30",
+        "q": "0.4",
+        "T": 1700,
+        "m": true
+      }
+    }
+  ]
+}

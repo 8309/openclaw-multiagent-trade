@@ -1,0 +1,21 @@
+{
+  "package": "research-contracts",
+  "version": "2026.03-phase1",
+  "contracts": {
+    "offline-research-run/v1": {
+      "path": "packages/research-contracts/contracts/offline-research-run.v1.json",
+      "kind": "research-run",
+      "format": "json"
+    },
+    "evaluation-report/v1": {
+      "path": "packages/research-contracts/contracts/evaluation-report.v1.json",
+      "kind": "evaluation-report",
+      "format": "json"
+    },
+    "trade-driven-backtest-report/v1": {
+      "path": "packages/research-contracts/contracts/trade-driven-backtest-report.v1.json",
+      "kind": "backtest-report",
+      "format": "json"
+    }
+  }
+}

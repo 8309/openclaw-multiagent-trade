@@ -1,0 +1,21 @@
+{
+  "contract_id": "execution-intent/v1",
+  "kind": "execution-intent",
+  "version": "1",
+  "scope": {
+    "phase": "phase1",
+    "interface_only": true,
+    "network_access": false
+  },
+  "required_fields": [
+    "intent_id",
+    "symbol",
+    "side",
+    "quantity",
+    "time_in_force"
+  ],
+  "allowed_sides": [
+    "buy",
+    "sell"
+  ]
+}

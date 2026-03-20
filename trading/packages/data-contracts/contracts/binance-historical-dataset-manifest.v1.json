@@ -1,0 +1,23 @@
+{
+  "contract_id": "binance-historical-dataset-manifest/v1",
+  "kind": "historical-dataset-manifest",
+  "version": "1",
+  "scope": {
+    "phase": "phase3",
+    "venue": "binance-usdsm",
+    "network_access": "public-market-data-only",
+    "credential_requirement": false
+  },
+  "required_fields": [
+    "contractId",
+    "dataset_id",
+    "source",
+    "symbol",
+    "start_date",
+    "end_date",
+    "raw_files",
+    "normalized_events_contract",
+    "normalized_events_path",
+    "event_count"
+  ]
+}

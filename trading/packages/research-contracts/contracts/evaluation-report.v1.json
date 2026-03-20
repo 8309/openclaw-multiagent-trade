@@ -1,0 +1,25 @@
+{
+  "contract_id": "evaluation-report/v1",
+  "kind": "evaluation-report",
+  "version": "1",
+  "scope": {
+    "phase": "phase1",
+    "mode": "offline",
+    "network_access": false
+  },
+  "required_fields": [
+    "run_id",
+    "status",
+    "metrics",
+    "notes"
+  ],
+  "allowed_statuses": [
+    "planned",
+    "complete",
+    "invalidated"
+  ],
+  "required_metrics": [
+    "event_count",
+    "input_count"
+  ]
+}

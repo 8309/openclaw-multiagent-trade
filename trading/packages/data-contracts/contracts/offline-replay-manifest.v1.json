@@ -1,0 +1,73 @@
+{
+  "contract_id": "offline-replay-manifest/v1",
+  "kind": "replay-manifest",
+  "version": "1",
+  "mode": "offline",
+  "scope": {
+    "phase": "phase1",
+    "offline_only": true,
+    "network_access": false
+  },
+  "required_top_level_fields": [
+    "run_id",
+    "mode",
+    "dataset",
+    "contracts",
+    "research",
+    "risk",
+    "execution",
+    "inputs",
+    "outputs"
+  ],
+  "required_contract_bindings": [
+    "catalog",
+    "market_data",
+    "replay_manifest",
+    "research_catalog",
+    "research_run",
+    "evaluation_report",
+    "risk_catalog",
+    "risk_envelope",
+    "risk_check_result",
+    "execution_catalog",
+    "execution_intent",
+    "execution_state_machine",
+    "execution_simulation_report"
+  ],
+  "required_research_fields": [
+    "experiment_id",
+    "hypothesis_id",
+    "owner",
+    "evaluation_contract"
+  ],
+  "required_risk_fields": [
+    "envelope",
+    "observed"
+  ],
+  "required_risk_observed_fields": [
+    "position_notional",
+    "daily_loss_pct",
+    "drawdown_pct"
+  ],
+  "required_execution_fields": [
+    "intent",
+    "transition_path"
+  ],
+  "required_input_fields": [
+    "name",
+    "path"
+  ],
+  "required_output_fields": [
+    "run_root"
+  ],
+  "run_root_prefix": "services/replay-runner/runs/",
+  "expected_run_artifacts": [
+    "plan.json",
+    "status.json",
+    "evaluation-template.json",
+    "research-run.json",
+    "risk-check-result.json",
+    "execution-simulation-report.json",
+    "evaluation-report.json"
+  ]
+}

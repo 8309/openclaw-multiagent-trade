@@ -1,0 +1,18 @@
+{
+  "contract_id": "paper-reconciliation-report/v1",
+  "kind": "paper-reconciliation-report",
+  "version": "1",
+  "scope": {
+    "phase": "phase3",
+    "mode": "paper",
+    "venue_orders": false
+  },
+  "required_fields": [
+    "contractId",
+    "session_id",
+    "status",
+    "open_position",
+    "order_count",
+    "fill_count"
+  ]
+}

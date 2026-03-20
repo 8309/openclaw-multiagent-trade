@@ -1,0 +1,13 @@
+{
+  "workId": "p2-offline-research-simulation-v1",
+  "timestamp": null,
+  "reviewer": "builder-gate-reviewer",
+  "decision": "BLOCK",
+  "targetBuilder": null,
+  "reasonCode": "AWAITING_GATE_REVIEW",
+  "reasonSummary": "Gate review has not run yet.",
+  "requiredActions": [
+    "Run the engineering planning stages before gate review."
+  ],
+  "reviewedFiles": []
+}

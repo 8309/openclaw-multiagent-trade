@@ -1,0 +1,20 @@
+{
+  "contract_id": "risk-envelope/v1",
+  "kind": "risk-envelope",
+  "version": "1",
+  "scope": {
+    "phase": "phase1",
+    "offline_only": true,
+    "network_access": false
+  },
+  "required_limit_fields": [
+    "max_position_notional",
+    "max_daily_loss_pct",
+    "max_drawdown_pct"
+  ],
+  "required_metadata_fields": [
+    "policy_id",
+    "owner",
+    "reviewed_at"
+  ]
+}

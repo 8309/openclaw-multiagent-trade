@@ -1,0 +1,8 @@
+.DS_Store
+*.log
+__pycache__/
+*.pyc
+
+platform/monitor-board/acknowledged-incidents.json
+platform/monitor-board/capture-audit/*
+!platform/monitor-board/capture-audit/README.md

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Codex Monitor Board</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">Host-side operations board example</p>
+          <h1>Codex Monitor Board</h1>
+          <p class="subtle">
+            Watch recorder health, capture quality, and operator interventions from a host-side oversight surface.
+          </p>
+        </div>
+        <div class="hero-actions">
+          <a class="link-button" id="dashboard-link" href="#" target="_blank" rel="noreferrer">Open dashboard</a>
+          <button id="refresh-button" type="button">Refresh now</button>
+        </div>
+      </header>
+
+      <section id="alerts" class="alerts"></section>
+
+      <section class="summary-grid">
+        <article class="summary-card">
+          <h2>Host tunnel</h2>
+          <p id="tunnel-state" class="status-pill">Checking...</p>
+        </article>
+        <article class="summary-card">
+          <h2>codex-dev-vm</h2>
+          <p id="dev-vm-state" class="status-pill">Checking...</p>
+          <p id="dev-vm-ip" class="meta"></p>
+        </article>
+        <article class="summary-card">
+          <h2>codex-trade-vm</h2>
+          <p id="trade-vm-state" class="status-pill">Checking...</p>
+          <p id="trade-vm-ip" class="meta"></p>
+        </article>
+        <article class="summary-card">
+          <h2>Local paper</h2>
+          <p id="paper-state" class="status-pill">Checking...</p>
+          <p id="paper-meta" class="meta"></p>
+        </article>
+      </section>
+
+      <section>
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Continuous capture</p>
+            <h2>Recorder control</h2>
+          </div>
+          <div class="watchlist-actions">
+            <input id="symbol-input" type="text" placeholder="Add symbol, e.g. SOLUSDT" />
+            <input id="chunk-input" type="number" min="30" step="30" value="300" />
+            <button id="add-symbol-button" type="button">Add + start</button>
+          </div>
+        </div>
+        <p id="board-timestamp" class="meta"></p>
+        <div id="recorders" class="recorder-grid"></div>
+      </section>
+
+      <section class="logs">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Diagnostics</p>
+            <h2>Recorder log tail</h2>
+          </div>
+          <div class="hero-actions">
+            <a class="link-button secondary-link" id="audit-md-link" href="/capture-audit/latest.md" target="_blank" rel="noreferrer">Audit markdown</a>
+            <a class="link-button secondary-link" id="audit-json-link" href="/capture-audit/latest.json" target="_blank" rel="noreferrer">Audit JSON</a>
+            <button id="incident-summary-button" type="button">Incident summary</button>
+          </div>
+        </div>
+        <pre id="log-output">No log loaded yet.</pre>
+      </section>
+
+      <section class="commands">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Fallback controls</p>
+            <h2>Host commands</h2>
+          </div>
+        </div>
+        <code id="command-trade-shell">codex-trade-runtime ssh</code>
+        <code id="command-phase3">codex-trade-runtime phase3-verify</code>
+        <code id="command-stack">codex-stack-check full</code>
+      </section>
+    </main>
+    <script src="/app.js" defer></script>
+  </body>
+  </html>

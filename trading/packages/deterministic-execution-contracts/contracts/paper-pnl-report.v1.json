@@ -1,0 +1,17 @@
+{
+  "contract_id": "paper-pnl-report/v1",
+  "kind": "paper-pnl-report",
+  "version": "1",
+  "scope": {
+    "phase": "phase3",
+    "mode": "paper",
+    "venue_orders": false
+  },
+  "required_fields": [
+    "contractId",
+    "session_id",
+    "realized_pnl",
+    "fee_paid",
+    "net_pnl"
+  ]
+}

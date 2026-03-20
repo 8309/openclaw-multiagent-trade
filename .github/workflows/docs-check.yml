@@ -1,0 +1,40 @@
+name: docs-check
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "README.md"
+      - "QUICKSTART.md"
+      - "DISCLAIMER.md"
+      - "SECURITY.md"
+      - "CONTRIBUTING.md"
+      - "docs/**"
+      - "platform/**"
+      - "trading/README.md"
+      - "trading/docs/**"
+      - "trading/scripts/check-docs.sh"
+      - ".github/workflows/docs-check.yml"
+
+jobs:
+  docs-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify top-level public docs
+        run: |
+          test -f README.md
+          test -f QUICKSTART.md
+          test -f DISCLAIMER.md
+          test -f SECURITY.md
+          test -f CONTRIBUTING.md
+          test -f docs/repo-map.md
+          test -f docs/public-boundaries.md
+          test -f docs/roadmap.md
+          test -f docs/glossary.md
+      - name: Verify public-safe path hygiene
+        run: |
+          ! rg -n '/home/rbb|192\.168\.122\.|id_ed25519_vm_control|snapshot-baselines|#token=' .
+      - name: Validate trading docs
+        working-directory: trading
+        run: bash ./scripts/check-docs.sh

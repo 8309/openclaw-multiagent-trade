@@ -1,0 +1,31 @@
+{
+  "contract_id": "perp-event-stream/v1",
+  "kind": "market-data-stream",
+  "version": "1",
+  "scope": {
+    "phase": "phase1",
+    "mode": "offline",
+    "single_venue_perpetual_futures": true,
+    "network_access": false
+  },
+  "encoding": "jsonl",
+  "required_common_fields": {
+    "ts": "string",
+    "symbol": "string",
+    "event": "string"
+  },
+  "event_types": {
+    "book_snapshot": {
+      "required_fields": {
+        "bid": "number",
+        "ask": "number"
+      }
+    },
+    "trade": {
+      "required_fields": {
+        "price": "number",
+        "size": "number"
+      }
+    }
+  }
+}

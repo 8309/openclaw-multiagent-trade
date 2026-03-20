@@ -1,0 +1,26 @@
+{
+  "package": "data-contracts",
+  "version": "2026.03-phase1",
+  "contracts": {
+    "perp-event-stream/v1": {
+      "path": "packages/data-contracts/contracts/perp-event-stream.v1.json",
+      "kind": "market-data-stream",
+      "format": "jsonl"
+    },
+    "offline-replay-manifest/v1": {
+      "path": "packages/data-contracts/contracts/offline-replay-manifest.v1.json",
+      "kind": "replay-manifest",
+      "format": "json"
+    },
+    "binance-historical-dataset-manifest/v1": {
+      "path": "packages/data-contracts/contracts/binance-historical-dataset-manifest.v1.json",
+      "kind": "historical-dataset-manifest",
+      "format": "json"
+    },
+    "binance-live-capture-session/v1": {
+      "path": "packages/data-contracts/contracts/binance-live-capture-session.v1.json",
+      "kind": "live-capture-session",
+      "format": "json"
+    }
+  }
+}

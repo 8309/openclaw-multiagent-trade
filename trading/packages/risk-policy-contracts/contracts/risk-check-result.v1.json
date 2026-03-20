@@ -1,0 +1,36 @@
+{
+  "contract_id": "risk-check-result/v1",
+  "kind": "risk-check-result",
+  "version": "1",
+  "scope": {
+    "phase": "phase1",
+    "offline_only": true,
+    "network_access": false
+  },
+  "required_fields": [
+    "contractId",
+    "run_id",
+    "policy_id",
+    "result",
+    "violations",
+    "evaluated_at",
+    "checked_limits",
+    "observed_values",
+    "notes"
+  ],
+  "required_checked_limit_fields": [
+    "max_position_notional",
+    "max_daily_loss_pct",
+    "max_drawdown_pct"
+  ],
+  "required_observed_fields": [
+    "position_notional",
+    "daily_loss_pct",
+    "drawdown_pct"
+  ],
+  "allowed_results": [
+    "pass",
+    "fail",
+    "not-run"
+  ]
+}

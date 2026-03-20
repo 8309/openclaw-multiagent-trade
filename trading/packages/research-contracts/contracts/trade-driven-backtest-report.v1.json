@@ -1,0 +1,19 @@
+{
+  "contract_id": "trade-driven-backtest-report/v1",
+  "kind": "backtest-report",
+  "version": "1",
+  "scope": {
+    "phase": "phase3",
+    "mode": "historical",
+    "execution_realism": "trade-driven"
+  },
+  "required_fields": [
+    "contractId",
+    "run_id",
+    "status",
+    "symbol",
+    "dataset_manifest_path",
+    "mode_label",
+    "metrics"
+  ]
+}

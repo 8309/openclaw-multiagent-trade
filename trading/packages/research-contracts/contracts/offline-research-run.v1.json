@@ -1,0 +1,40 @@
+{
+  "contract_id": "offline-research-run/v1",
+  "kind": "research-run",
+  "version": "1",
+  "scope": {
+    "phase": "phase1",
+    "mode": "offline",
+    "network_access": false
+  },
+  "required_research_fields": [
+    "experiment_id",
+    "hypothesis_id",
+    "owner",
+    "evaluation_contract"
+  ],
+  "required_output_artifacts": [
+    "plan.json",
+    "status.json",
+    "evaluation-template.json",
+    "research-run.json",
+    "risk-check-result.json",
+    "execution-simulation-report.json",
+    "evaluation-report.json"
+  ],
+  "required_run_fields": [
+    "contractId",
+    "run_id",
+    "dataset",
+    "research",
+    "summary",
+    "notes"
+  ],
+  "required_summary_fields": [
+    "event_count",
+    "input_count",
+    "trade_event_count",
+    "book_snapshot_count",
+    "symbol_count"
+  ]
+}

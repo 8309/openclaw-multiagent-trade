@@ -1,0 +1,29 @@
+{
+  "run_id": "missing-dataset-backtest",
+  "dataset_manifest_path": "services/binance-historical-adapter/datasets/missing/dataset-manifest.json",
+  "contracts": {
+    "data_catalog": "packages/data-contracts/catalog.json",
+    "dataset_manifest": "binance-historical-dataset-manifest/v1",
+    "market_data": "perp-event-stream/v1",
+    "research_catalog": "packages/research-contracts/catalog.json",
+    "backtest_report": "trade-driven-backtest-report/v1",
+    "execution_catalog": "packages/deterministic-execution-contracts/catalog.json",
+    "paper_order_log": "paper-order-log/v1",
+    "paper_fill_log": "paper-fill-log/v1",
+    "paper_pnl_report": "paper-pnl-report/v1",
+    "paper_reconciliation_report": "paper-reconciliation-report/v1"
+  },
+  "strategy": {
+    "strategy_id": "sample-historical-momentum",
+    "symbol": "BTCUSDT",
+    "side": "buy",
+    "quantity": 0.01,
+    "entry_trade_index": 0,
+    "exit_trade_index": 1,
+    "fee_bps": 5.0,
+    "funding_bps": 0.0
+  },
+  "outputs": {
+    "run_root": "services/backtest-runner/runs/missing-dataset-backtest"
+  }
+}

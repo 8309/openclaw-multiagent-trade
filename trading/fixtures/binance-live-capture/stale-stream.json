@@ -1,0 +1,35 @@
+{
+  "symbol": "BTCUSDT",
+  "snapshot": {
+    "lastUpdateId": 100,
+    "bids": [["100.0", "1.0"]],
+    "asks": [["100.5", "1.0"]]
+  },
+  "messages": [
+    {
+      "stream": "btcusdt@depth@100ms",
+      "data": {
+        "e": "depthUpdate",
+        "E": 1000,
+        "s": "BTCUSDT",
+        "U": 101,
+        "u": 101,
+        "pu": 100,
+        "b": [["100.1", "1.0"]],
+        "a": [["100.4", "1.0"]]
+      }
+    },
+    {
+      "stream": "btcusdt@aggTrade",
+      "data": {
+        "e": "aggTrade",
+        "E": 8001,
+        "s": "BTCUSDT",
+        "p": "100.40",
+        "q": "0.5",
+        "T": 8001,
+        "m": false
+      }
+    }
+  ]
+}

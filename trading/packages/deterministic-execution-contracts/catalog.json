@@ -1,0 +1,41 @@
+{
+  "package": "deterministic-execution-contracts",
+  "version": "2026.03-phase1",
+  "contracts": {
+    "execution-intent/v1": {
+      "path": "packages/deterministic-execution-contracts/contracts/execution-intent.v1.json",
+      "kind": "execution-intent",
+      "format": "json"
+    },
+    "execution-state-machine/v1": {
+      "path": "packages/deterministic-execution-contracts/contracts/execution-state-machine.v1.json",
+      "kind": "execution-state-machine",
+      "format": "json"
+    },
+    "execution-simulation-report/v1": {
+      "path": "packages/deterministic-execution-contracts/contracts/execution-simulation-report.v1.json",
+      "kind": "execution-simulation-report",
+      "format": "json"
+    },
+    "paper-order-log/v1": {
+      "path": "packages/deterministic-execution-contracts/contracts/paper-order-log.v1.json",
+      "kind": "paper-order-log",
+      "format": "json"
+    },
+    "paper-fill-log/v1": {
+      "path": "packages/deterministic-execution-contracts/contracts/paper-fill-log.v1.json",
+      "kind": "paper-fill-log",
+      "format": "json"
+    },
+    "paper-pnl-report/v1": {
+      "path": "packages/deterministic-execution-contracts/contracts/paper-pnl-report.v1.json",
+      "kind": "paper-pnl-report",
+      "format": "json"
+    },
+    "paper-reconciliation-report/v1": {
+      "path": "packages/deterministic-execution-contracts/contracts/paper-reconciliation-report.v1.json",
+      "kind": "paper-reconciliation-report",
+      "format": "json"
+    }
+  }
+}

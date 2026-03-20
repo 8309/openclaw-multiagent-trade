@@ -1,0 +1,29 @@
+{
+  "contract_id": "execution-simulation-report/v1",
+  "kind": "execution-simulation-report",
+  "version": "1",
+  "scope": {
+    "phase": "phase2",
+    "offline_only": true,
+    "network_access": false
+  },
+  "required_fields": [
+    "contractId",
+    "run_id",
+    "intent_id",
+    "initial_state",
+    "final_state",
+    "transition_log",
+    "evaluated_at",
+    "notes"
+  ],
+  "allowed_final_states": [
+    "rejected",
+    "simulated"
+  ],
+  "required_transition_fields": [
+    "from",
+    "to",
+    "status"
+  ]
+}

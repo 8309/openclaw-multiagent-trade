@@ -1,0 +1,16 @@
+{
+  "package": "risk-policy-contracts",
+  "version": "2026.03-phase1",
+  "contracts": {
+    "risk-envelope/v1": {
+      "path": "packages/risk-policy-contracts/contracts/risk-envelope.v1.json",
+      "kind": "risk-envelope",
+      "format": "json"
+    },
+    "risk-check-result/v1": {
+      "path": "packages/risk-policy-contracts/contracts/risk-check-result.v1.json",
+      "kind": "risk-check-result",
+      "format": "json"
+    }
+  }
+}

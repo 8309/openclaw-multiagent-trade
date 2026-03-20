@@ -1,0 +1,9 @@
+{
+  "strategy_id": "sample-paper",
+  "symbol": "BTCUSDT",
+  "side": "buy",
+  "quantity": 1.0,
+  "entry_trade_count": 1,
+  "exit_trade_count": 2,
+  "fee_bps": 5.0
+}

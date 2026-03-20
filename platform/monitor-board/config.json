@@ -1,0 +1,12 @@
+{
+  "watchlist": [
+    {
+      "symbol": "BTCUSDT",
+      "chunkSeconds": 300
+    },
+    {
+      "symbol": "ETHUSDT",
+      "chunkSeconds": 300
+    }
+  ]
+}

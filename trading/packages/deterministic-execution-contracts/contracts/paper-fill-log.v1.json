@@ -1,0 +1,15 @@
+{
+  "contract_id": "paper-fill-log/v1",
+  "kind": "paper-fill-log",
+  "version": "1",
+  "scope": {
+    "phase": "phase3",
+    "mode": "paper",
+    "venue_orders": false
+  },
+  "required_fields": [
+    "contractId",
+    "session_id",
+    "fills"
+  ]
+}

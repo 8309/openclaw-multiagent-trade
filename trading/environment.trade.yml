@@ -1,0 +1,12 @@
+name: crypto-trade-env
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - git
+  - jq
+  - make
+  - ripgrep
+  - pip:
+      - websockets==15.0.1

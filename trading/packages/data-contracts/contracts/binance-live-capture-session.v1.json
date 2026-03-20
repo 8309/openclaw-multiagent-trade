@@ -1,0 +1,22 @@
+{
+  "contract_id": "binance-live-capture-session/v1",
+  "kind": "live-capture-session",
+  "version": "1",
+  "scope": {
+    "phase": "phase3",
+    "venue": "binance-usdsm",
+    "network_access": "public-market-data-only",
+    "credential_requirement": false
+  },
+  "required_fields": [
+    "contractId",
+    "capture_id",
+    "symbol",
+    "snapshot_path",
+    "raw_messages_path",
+    "normalized_events_contract",
+    "normalized_events_path",
+    "sequence_status",
+    "event_counts"
+  ]
+}

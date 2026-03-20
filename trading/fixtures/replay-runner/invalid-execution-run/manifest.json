@@ -1,0 +1,62 @@
+{
+  "run_id": "invalid-execution-run",
+  "mode": "offline",
+  "dataset": "sample-perp-events",
+  "contracts": {
+    "catalog": "packages/data-contracts/catalog.json",
+    "market_data": "perp-event-stream/v1",
+    "replay_manifest": "offline-replay-manifest/v1",
+    "research_catalog": "packages/research-contracts/catalog.json",
+    "research_run": "offline-research-run/v1",
+    "evaluation_report": "evaluation-report/v1",
+    "risk_catalog": "packages/risk-policy-contracts/catalog.json",
+    "risk_envelope": "risk-envelope/v1",
+    "risk_check_result": "risk-check-result/v1",
+    "execution_catalog": "packages/deterministic-execution-contracts/catalog.json",
+    "execution_intent": "execution-intent/v1",
+    "execution_state_machine": "execution-state-machine/v1",
+    "execution_simulation_report": "execution-simulation-report/v1"
+  },
+  "research": {
+    "experiment_id": "invalid-execution-study",
+    "hypothesis_id": "invalid-transition-detection",
+    "owner": "phase2-lab",
+    "evaluation_contract": "evaluation-report/v1"
+  },
+  "risk": {
+    "envelope": {
+      "policy_id": "phase2-invalid-execution-risk-policy",
+      "owner": "risk-research",
+      "reviewed_at": "2026-03-14T00:00:00Z",
+      "max_position_notional": 50000,
+      "max_daily_loss_pct": 5,
+      "max_drawdown_pct": 10
+    },
+    "observed": {
+      "position_notional": 12500,
+      "daily_loss_pct": 1.5,
+      "drawdown_pct": 2.25
+    }
+  },
+  "execution": {
+    "intent": {
+      "intent_id": "invalid-execution-intent-001",
+      "symbol": "BTCUSDT",
+      "side": "buy",
+      "quantity": 1.25,
+      "time_in_force": "IOC"
+    },
+    "transition_path": [
+      "simulated"
+    ]
+  },
+  "inputs": [
+    {
+      "name": "events",
+      "path": "fixtures/replay-runner/sample-run/input/events.jsonl"
+    }
+  ],
+  "outputs": {
+    "run_root": "services/replay-runner/runs/invalid-execution-run"
+  }
+}

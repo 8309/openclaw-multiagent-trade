@@ -1,0 +1,52 @@
+# Component Map
+
+- `packages/data-contracts/`
+  - `perp-event-stream/v1`
+  - `offline-replay-manifest/v1`
+  - `binance-historical-dataset-manifest/v1`
+  - `binance-live-capture-session/v1`
+- `packages/research-contracts/`
+  - `offline-research-run/v1`
+  - `evaluation-report/v1`
+  - `trade-driven-backtest-report/v1`
+- `packages/risk-policy-contracts/`
+  - `risk-envelope/v1`
+  - `risk-check-result/v1`
+- `packages/deterministic-execution-contracts/`
+  - `execution-intent/v1`
+  - `execution-state-machine/v1`
+  - `execution-simulation-report/v1`
+  - `paper-order-log/v1`
+  - `paper-fill-log/v1`
+  - `paper-pnl-report/v1`
+  - `paper-reconciliation-report/v1`
+- `packages/shared-bootstrap/`
+  - bootstrap conventions and shared Phase 1 scaffolding guidance
+- `services/replay-runner/`
+  - offline replay execution against data, research, risk, and execution contracts only
+- `services/binance-historical-adapter/`
+  - keyless public Binance historical sync and normalization
+- `services/backtest-runner/`
+  - trade-driven historical backtesting from normalized public Binance data
+- `services/binance-live-capture/`
+  - keyless public Binance live market-data capture with depth sequencing guardrails
+- `services/local-paper-engine/`
+  - keyless local paper trading from public capture bundles or bounded live capture
+- `services/risk-policy-evaluator/`
+  - offline risk envelope evaluation only
+- `services/execution-simulator/`
+  - offline deterministic execution simulation only
+- `services/contract-validation/`
+  - repository, boundary, and contract-package validation only
+- `artifacts/offline-runs/`
+  - host-side promoted successful run bundles only
+- `services/binance-historical-adapter/datasets/`
+  - local historical dataset bundles
+- `services/binance-live-capture/captures/`
+  - local live-capture bundles
+- `services/backtest-runner/runs/`
+  - local backtest artifacts
+- `services/local-paper-engine/sessions/`
+  - local paper-session artifacts
+
+The repository layout preserves these boundaries explicitly in Phase 3 keyless mode.

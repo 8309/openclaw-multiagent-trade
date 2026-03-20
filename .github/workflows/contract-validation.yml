@@ -1,0 +1,22 @@
+name: contract-validation
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "trading/packages/**"
+      - "trading/services/**"
+      - "trading/docs/contracts/**"
+      - "trading/scripts/check-contracts.sh"
+      - ".github/workflows/contract-validation.yml"
+
+jobs:
+  contract-validation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate trading contracts
+        working-directory: trading
+        run: |
+          bash ./scripts/check-contracts.sh
+          ./services/contract-validation/run.sh check
